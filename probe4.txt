@@ -1,4 +1,0 @@
-A
-B -&gt; C
-D &lt; E
-F &amp; G
