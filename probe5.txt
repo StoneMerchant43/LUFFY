@@ -1,3 +1,0 @@
-arrow test: A to B
-tag test: repository-url
-amp test: G
